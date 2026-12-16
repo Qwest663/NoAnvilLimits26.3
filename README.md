@@ -5,4 +5,6 @@ Fork of https://github.com/itscrystalline/NoAnvilLimits but with duck.ai code to
 Simple lightweight mod to effectively remove the Anvil rename limit, lifting
 from 50 to 32767.
 
+Removed the /n from the original mod
+
 This was ideally for singleplayer/modded multiplayer servers, so it need to be installed on the client and server
